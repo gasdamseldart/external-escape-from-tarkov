@@ -1,0 +1,5 @@
+# runtime pins for external-escape-from-tarkov (xrsc-aafe10)
+click>=8,<9
+tomli; python_version < '3.11'
+rich
+# zwrv-23b0
