@@ -1,0 +1,7 @@
+# xrsc-aafe10
+node_modules/
+*.log
+Thumbs.db
+*.egg-info/
+vendor/
+# 4z4v-b5fe
